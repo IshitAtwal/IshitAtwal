@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Ishit Atwal: Cloud and DevOps Engineer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0612"/><stop offset="1" stop-color="#1a0f33"/></linearGradient>
+<linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#a47bf0"><animate attributeName="stop-color" values="#a47bf0;#ffc86b;#a47bf0" dur="6s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#ffc86b"><animate attributeName="stop-color" values="#ffc86b;#a47bf0;#ffc86b" dur="6s" repeatCount="indefinite"/></stop></linearGradient>
+<linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a4fc4"/><stop offset="1" stop-color="#3a1f73"/></linearGradient>
+<radialGradient id="g1"><stop offset="0" stop-color="#7a4fc4" stop-opacity=".55"/><stop offset="1" stop-color="#7a4fc4" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#ffc86b" stop-opacity=".35"/><stop offset="1" stop-color="#ffc86b" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1000" height="300" rx="20"/></clipPath>
+</defs>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.name{font-size:50px;font-weight:800;fill:url(#name)}
+.tag{font-size:22px;font-weight:600;fill:#c9b8ee;opacity:0}
+.num{font-size:22px;font-weight:800;fill:#ffffff}
+.lab{font-size:12px;fill:#c9b8ee;letter-spacing:1px;text-transform:uppercase}
+@keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%,21%{opacity:1;transform:none}25%,100%{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.t0{opacity:1}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1000" height="300" fill="url(#bg)"/>
+<circle cx="120" cy="140" r="220" fill="url(#g1)"><animate attributeName="cx" values="120;220;120" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="900" cy="60" r="200" fill="url(#g2)"><animate attributeName="cy" values="60;140;60" dur="11s" repeatCount="indefinite"/></circle>
+<g stroke="#7a4fc4" stroke-opacity=".12"><line x1="0" y1="0" x2="0" y2="300"/><line x1="50" y1="0" x2="50" y2="300"/><line x1="100" y1="0" x2="100" y2="300"/><line x1="150" y1="0" x2="150" y2="300"/><line x1="200" y1="0" x2="200" y2="300"/><line x1="250" y1="0" x2="250" y2="300"/><line x1="300" y1="0" x2="300" y2="300"/><line x1="350" y1="0" x2="350" y2="300"/><line x1="400" y1="0" x2="400" y2="300"/><line x1="450" y1="0" x2="450" y2="300"/><line x1="500" y1="0" x2="500" y2="300"/><line x1="550" y1="0" x2="550" y2="300"/><line x1="600" y1="0" x2="600" y2="300"/><line x1="650" y1="0" x2="650" y2="300"/><line x1="700" y1="0" x2="700" y2="300"/><line x1="750" y1="0" x2="750" y2="300"/><line x1="800" y1="0" x2="800" y2="300"/><line x1="850" y1="0" x2="850" y2="300"/><line x1="900" y1="0" x2="900" y2="300"/><line x1="950" y1="0" x2="950" y2="300"/><line x1="1000" y1="0" x2="1000" y2="300"/><line x1="0" y1="0" x2="1000" y2="0"/><line x1="0" y1="50" x2="1000" y2="50"/><line x1="0" y1="100" x2="1000" y2="100"/><line x1="0" y1="150" x2="1000" y2="150"/><line x1="0" y1="200" x2="1000" y2="200"/><line x1="0" y1="250" x2="1000" y2="250"/><line x1="0" y1="300" x2="1000" y2="300"/></g>
+<g style="animation:float 4s ease-in-out infinite"><rect x="40" y="60" width="180" height="180" rx="36" fill="url(#tile)" stroke="#a47bf0" stroke-width="2"/>
+<text x="130" y="178" text-anchor="middle" font-size="80" font-weight="800" fill="#ffffff">IA</text></g>
+<text class="name" x="250" y="118" style="animation:rise .8s backwards">Ishit Atwal</text>
+<text class="tag t0" x="250" y="168" style="animation:cycle 12s infinite;animation-delay:0s">Cloud &amp; DevOps Engineer</text>
+<text class="tag" x="250" y="168" style="animation:cycle 12s infinite;animation-delay:3s">AWS · Docker · Kubernetes · Terraform</text>
+<text class="tag" x="250" y="168" style="animation:cycle 12s infinite;animation-delay:6s">CI/CD Automation with Jenkins &amp; GitHub Actions</text>
+<text class="tag" x="250" y="168" style="animation:cycle 12s infinite;animation-delay:9s">Building scalable and reliable systems</text>
+<g style="animation:rise .8s 0.40s backwards"><rect x="250" y="205" width="160" height="58" rx="14" fill="#ffffff" fill-opacity=".08" stroke="#7a4fc4" stroke-opacity=".67"/><text x="330" y="233" text-anchor="middle" class="num">AWS</text><text x="330" y="252" text-anchor="middle" class="lab">Cloud</text></g>
+<g style="animation:rise .8s 0.52s backwards"><rect x="425" y="205" width="160" height="58" rx="14" fill="#ffffff" fill-opacity=".08" stroke="#7a4fc4" stroke-opacity=".67"/><text x="505" y="233" text-anchor="middle" class="num">CI/CD</text><text x="505" y="252" text-anchor="middle" class="lab">Automation</text></g>
+<g style="animation:rise .8s 0.64s backwards"><rect x="600" y="205" width="160" height="58" rx="14" fill="#ffffff" fill-opacity=".08" stroke="#7a4fc4" stroke-opacity=".67"/><text x="680" y="233" text-anchor="middle" class="num">Terraform</text><text x="680" y="252" text-anchor="middle" class="lab">IaC</text></g>
+<g style="animation:rise .8s 0.76s backwards"><rect x="775" y="205" width="160" height="58" rx="14" fill="#ffffff" fill-opacity=".08" stroke="#7a4fc4" stroke-opacity=".67"/><text x="855" y="233" text-anchor="middle" class="num">32</text><text x="855" y="252" text-anchor="middle" class="lab">Public repos</text></g>
+</g></svg>

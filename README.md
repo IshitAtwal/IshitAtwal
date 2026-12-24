@@ -37,7 +37,7 @@
 <div align="center">
 
 <!--START_SECTION:numbers-->
-**32** public repos · **3** GitHub followers
+**32** public repos · **8** languages used · **3** GitHub followers
 <!--END_SECTION:numbers-->
 
 </div>
