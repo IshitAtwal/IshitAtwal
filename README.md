@@ -93,6 +93,6 @@
 
 ---
 
-<p align="center">
-  <sub>🔄 Refreshes daily via GitHub Actions · Layout adapted from <a href="https://github.com/LondheShubham153">Shubham Londhe</a></sub>
-</p>
+#<p align="center">
+ # <sub>🔄 Refreshes daily via GitHub Actions · Layout adapted from <a href="https://github.com/LondheShubham153">Shubham Londhe</a></sub>
+#</p>
