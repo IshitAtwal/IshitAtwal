@@ -91,8 +91,6 @@
 - 💼 **Cloud and DevOps roles or projects:** message me on [LinkedIn](https://www.linkedin.com/in/ishit-atwal-hp37/)
 - 📧 **Email:** [ishitatwal20@gmail.com](mailto:ishitatwal20@gmail.com)
 
----
 
-#<p align="center">
- # <sub>🔄 Refreshes daily via GitHub Actions · Layout adapted from <a href="https://github.com/LondheShubham153">Shubham Londhe</a></sub>
-#</p>
+
+
