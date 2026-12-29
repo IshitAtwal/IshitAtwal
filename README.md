@@ -61,6 +61,7 @@
 | [**Dockerized-Django-app-2**](https://github.com/IshitAtwal/Dockerized-Django-app-2) | JavaScript | 11 Dec 2026 |
 | [**Edu-vault**](https://github.com/IshitAtwal/Edu-vault) | JavaScript | 8 Dec 2026 |
 | [**page-pine-books**](https://github.com/IshitAtwal/page-pine-books) | TypeScript | 25 Nov 2026 |
+| [**Ankit-portfolio**](https://github.com/IshitAtwal/Ankit-portfolio) | TypeScript | 3 Nov 2026 |
 | [**Prometheus-project**](https://github.com/IshitAtwal/Prometheus-project) | Python | 28 Oct 2026 |
 | [**demo-docker**](https://github.com/IshitAtwal/demo-docker) | HTML | 27 Oct 2026 |
 <!--END_SECTION:recent-->
